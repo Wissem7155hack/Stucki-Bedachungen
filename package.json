@@ -1,14 +1,14 @@
 {
-  "name": "Bauservice Wendland | Bau & Handwerk",
+  "name": "stucki-bedachungen",
   "private": true,
   "predeploy": "npm run build",
   "deploy": "gh-pages -d dist --dotfiles",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
-  "homepage": "https://wissem7155hack.github.io/Bauservice-Wendland",
+  "homepage": "https://wissem7155hack.github.io/stucki-bedachungen",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Wissem7155hack/Bauservice-Wendland.git"
+    "url": "https://github.com/Wissem7155hack/stucki-bedachungen.git"
   },
   "scripts": {
     "dev": "vite",

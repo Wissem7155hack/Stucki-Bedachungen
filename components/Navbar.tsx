@@ -1,22 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Phone, Leaf, FileText } from 'lucide-react';
+import { Menu, X, Phone, House } from 'lucide-react';
 import { NavigationLinks } from '../types';
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
 
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 50);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
-  // Hintergrundfarbe anpassen
+  // Background color adjustment
   const navClass = `fixed w-full z-50 transition-all duration-500 bg-[#1a261b] shadow-lg py-4`;
 
   const textColor = 'text-white';
@@ -40,9 +31,9 @@ const Navbar: React.FC = () => {
             {/* Logo */}
             <Link to={NavigationLinks.HOME} className="flex flex-col items-center group z-50">
               <div className={`flex items-center ${logoColor} group-hover:${hoverColor} transition-colors`}>
-                <Leaf className="h-8 w-8 mr-2" />
+                <House className="h-8 w-8 mr-2" />
                 <div className="flex flex-col">
-                  <span className="text-lg font-serif font-bold leading-none"> Bauservice Wendland </span>
+                  <span className="text-2xl font-headline tracking-tight"> Stucki Bedachungen </span>
                 </div>
               </div>
             </Link>
@@ -61,19 +52,17 @@ const Navbar: React.FC = () => {
               ))}
             </div>
 
-            {/* Kontakt - Desktop */}
+            {/* Contact - Desktop */}
             <div className="hidden md:flex items-center space-x-4 lg:space-x-6 pl-4 lg:pl-8 lg:border-l lg:border-white/20">
-              <a href="tel:+4915257006453" className="flex items-center text-gold-500 hover:text-white transition-colors group">
+              <a href="tel:+41798329660" className="flex items-center text-gold-500 hover:text-white transition-colors group">
                 <div className="w-8 h-8 rounded-full border border-gold-500 flex items-center justify-center mr-3 group-hover:bg-gold-500 group-hover:text-earth-900 transition-all">
                   <Phone size={14} />
                 </div>
-                <span className={`text-sm font-bold tracking-wide ${textColor} group-hover:text-gold-500 transition-colors`}>+490152 57006453
-
-                </span>
+                <span className={`text-sm font-bold tracking-wide ${textColor} group-hover:text-gold-500 transition-colors`}>+41 79 832 96 60</span>
               </a>
             </div>
 
-            {/* Mobile Menü Button */}
+            {/* Mobile Menu Button */}
             <div className="md:hidden flex items-center z-50">
               <button onClick={() => setIsOpen(!isOpen)} className="text-white hover:text-gold-500 transition-colors p-2">
                 {isOpen ? <X size={32} /> : <Menu size={32} />}
@@ -82,7 +71,7 @@ const Navbar: React.FC = () => {
           </div>
         </div>
 
-        {/* Mobile Menü Overlay */}
+        {/* Mobile Menu Overlay */}
         <div className={`fixed inset-0 bg-[#1a261b] transform transition-transform duration-500 ease-in-out z-40 ${isOpen ? 'translate-x-0' : 'translate-x-full'}`}>
           <div className="flex flex-col items-center justify-center h-full space-y-8 pt-16">
             {navLinks.map((link) => (
@@ -97,19 +86,19 @@ const Navbar: React.FC = () => {
             ))}
 
             <div className="mt-12 flex flex-col items-center space-y-4 border-t border-white/10 pt-12 w-48">
-              <a href="mailto:Bauservicewendland@gmx.de" className="flex flex-col items-center text-gold-500">
-                <span className="text-xl font-serif text-white">Bauservicewendland@gmx.de</span>
+              <a href="mailto:info@stucki-bedachungen.ch" className="flex flex-col items-center text-gold-500">
+                <span className="text-xl font-serif text-white">info@stucki-bedachungen.ch</span>
               </a>
-              <a href="tel:+4915257006453" className="flex flex-col items-center text-gold-500">
+              <a href="tel:+41798329660" className="flex flex-col items-center text-gold-500">
                 <Phone size={32} className="mb-2" />
-                <span className="text-xl font-serif text-white">+490152 57006453</span>
+                <span className="text-xl font-serif text-white">+41 79 832 96 60</span>
               </a>
             </div>
           </div>
         </div>
       </nav>
 
-      {/* Platz für die feste Navbar */}
+      {/* Spacer for fixed Navbar */}
       <div className="h-20"></div>
     </>
   );

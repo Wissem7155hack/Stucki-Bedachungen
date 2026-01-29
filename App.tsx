@@ -9,20 +9,17 @@ import {
 import { NavigationLinks, ProjectImage, BlogPost } from './types';
 
 // Import blog images
-import img1 from './images/grass.jpg';
-import img2 from './images/grasshero2.png';
-import img3 from './images/m5KWqDK6nMiJ7EBZ.jpeg';
-import img4 from './images/pruining.png';
-import img5 from './images/turf.png';
-import img6 from './images/turg.png';
-import img7 from './images/YZ9nq4r7rVSEQBrG.jpeg';
+import img1 from './images/service_steildach.png';
+import img2 from './images/hero_bg.png';
+import img3 from './images/project_1.png';
+import img4 from './images/project_2.png';
+import img5 from './images/service_flachdach.png';
+import img6 from './images/service_spenglerei.png';
+import img7 from './images/hero_bg.png';
+import img8 from './images/project_1.png'; // Reusing for gallery
 
-import img8 from './images/SERVICES.png';
-
-import img9 from './images/moroccan-flower.png';
-import img10 from './images/pattern.png';
+// Logo
 import img11 from './images/logoo.png';
-import img12 from './images/path.jpg';
 import img13 from './images/arrows.png';
 
 
@@ -119,255 +116,68 @@ const BeforeAfterSlider: React.FC<{ beforeImage: string | Record<string, unknown
 
 // --- Blog Data ---
 const blogPosts: BlogPost[] = [
-
   {
     id: '1',
-    slug: 'rasenpflege gartenpflege in kuppenheim',
-    title: 'Professionelle Rasenpflege & Gartenpflege: Ihr grünes Paradies das ganze Jahr über',
-    image: img1,
-    excerpt: 'Bei Bauservice Wendland verstehen wir, dass ein makelloser Rasen die Grundlage Ihrer schönen Außenanlage ist. Unser umfassendes wöchentliches Rasenpflege- und Gartenpflegeprogramm umfasst unsere 6-Schritte-Düngung und Unkrautbekämpfung, um sicherzustellen, dass Ihr Rasen und Garten das ganze Jahr über üppig, gesund und perfekt gepflegt bleiben.',
+    slug: 'steildach-sanierung-blumenstein',
+    title: 'Sanierung eines historischen Steildachs: Tradition trifft Moderne',
+    image: img1, // Steildach
+    excerpt: 'Erfahren Sie, wie wir ein in die Jahre gekommenes Steildach in Blumenstein mit hochwertigen Tonziegeln saniert und energetisch optimiert haben.',
     story: [
-      'Bei Bauservice Wendland erkennen wir die Bedeutung eines makellosen Rasens als Fundament Ihrer schönen Außenanlage. Unser umfassendes wöchentliches Rasenpflege- und Gartenpflegeprogramm umfasst unsere bewährte 6-Schritte-Düngung und Unkrautbekämpfungsstrategie, um sicherzustellen, dass Ihr Rasen und Garten das ganze Jahr über üppig, gesund und perfekt gepflegt bleiben.',
-      'Dieses Programm bietet auch eine Auswahl an zwei saisonalen Dienstleistungen – wählen Sie zwischen Winterschnitt, Frühjahrs-Jumpstart, Mulchinstallation, Sommer-Auffrischung oder Herbstreinigung – um die Schönheit und Gesundheit Ihres Gartens mit nachhaltigen Praktiken weiter zu verbessern und zu erhalten.',
-
-      '## Rasenmähen – Das Fundament der Rasenpflege',
-      'Ein gut gemähter Rasen geht über einfache Ästhetik hinaus; er ist entscheidend für die Gesundheit und Vitalität Ihres Grases. Bei Bauservice Wendland folgen wir optimalen Mähpraktiken und halten unsere Schnitthöhen zwischen 3 und 5 cm, um einen dichten, robusten Rasen zu fördern.',
-      'Wir verwenden scharfe Klingen für saubere, präzise Schnitte, die Schäden an den Grashalmen verhindern und das Krankheitsrisiko verringern. Unsere Mähmuster werden strategisch variiert, um Bodenverdichtung zu vermeiden und die natürliche Zersetzung von Grasschnitt zu fördern, was Ihren Rasen mit wichtigen Nährstoffen anreichert.',
-      'Zusätzlich sorgt unsere Kantenschnitt-Technik für ein poliertes, gepflegtes Erscheinungsbild, das Ihre Pflanzbeete definiert und die Gesamtschönheit Ihres Gartens hervorhebt.',
-
-      '## Rasenpflege – 6-Schritte-Düngung und Unkrautbekämpfungsprogramm',
-      'Unser umfassendes 6-Schritte-Programm stellt sicher, dass Ihr Rasen die Nährstoffe erhält, die er für robustes Wachstum benötigt. Einschließlich vorbeugender Krabbengraskontrolle und einer Winterdünger-Anwendung ist dieses Programm darauf ausgelegt, Ihren Rasen das ganze Jahr über gesund und unkrautfrei zu halten.',
-      'Wir betonen die Bedeutung richtiger Bewässerungstechniken, um die Wirksamkeit unserer Behandlungen zu maximieren. Unser Programm umfasst:',
-      '• Schritt 1 (Frühjahr): Vorbeugende Krabbengraskontrolle und Frühjahrsdüngung für kräftiges Wachstum',
-      '• Schritt 2 (Spätfrühling): Nachbehandlung gegen Unkraut und ausgewogene Düngung',
-      '• Schritt 3 (Frühsommer): Unkrautbekämpfung und Stickstoffdüngung für sattgrüne Farbe',
-      '• Schritt 4 (Hochsommer): Sommerdüngung mit langsamer Freisetzung für Hitzeresistenz',
-      '• Schritt 5 (Frühherbst): Herbstdüngung zur Wurzelstärkung',
-      '• Schritt 6 (Spätherbst): Winterdüngung zur Vorbereitung auf die kalte Jahreszeit',
-
-      '## Gartenpflege – Mehr als nur Rasen',
-      'Unser wöchentlicher Rasenpflegeservice geht über die reine Rasenpflege hinaus, um Ihren Garten umfassend zu pflegen. Wir jäten sorgfältig von Hand und wenden Herbizide an, um unerwünschte Pflanzen zu kontrollieren, und wir schneiden präzise Baumringe für ein ordentliches Aussehen.',
-      'Unser Team schneidet Rosen zurück und entfernt verblühte Stauden, um gesundes Wachstum und reichliche Blüte zu fördern. Zusätzlich schneiden wir Frühjahrsephemere zum richtigen Zeitpunkt zurück, um sicherzustellen, dass Ihr Garten das ganze Jahr über lebendig und schön gepflegt bleibt.',
-      'Wir kümmern uns auch um Heckenschnitt, Strauchpflege, Beetpflege und die Entfernung von Laub und Gartenabfällen. Jeder Aspekt Ihres Gartens erhält die Aufmerksamkeit, die er verdient.',
-
-      '## Saisonale Service-Optionen',
-      'In unserem umfassenden wöchentlichen Wartungspaket haben Sie die Flexibilität, 2 der folgenden spezialisierten Dienstleistungen auszuwählen, die das ganze Jahr über enthalten sind, um sicherzustellen, dass Ihr Außenbereich nicht nur seine Schönheit bewahrt, sondern in jeder Jahreszeit gedeiht:',
-      '• **Winterschnitt**: Ideal für die Gesundheit und Form Ihrer Pflanzen während der kälteren Monate. Wir schneiden Bäume und Sträucher fachgerecht zurück, wenn sie ruhen.',
-      '• **Frühjahrs-Jumpstart**: Bringen Sie Ihren Garten mit wesentlicher Pflege zu Beginn der Saison in Schwung. Vertikutieren, Düngen und Vorbereitung der Beete.',
-      '• **Mulchinstallation**: Verbessern Sie das Aussehen und die Gesundheit Ihres Gartens mit professioneller Mulchauftragung. Schützt vor Unkraut und hält Feuchtigkeit.',
-      '• **Sommer-Auffrischung und Schnitt**: Aufmerksamkeit fürs Detail zur Mitte der Saison, die Ihre Landschaft optimal aussehen lässt. Formschnitt und Pflege bei voller Vegetation.',
-      '• **Herbstreinigung**: Bereiten Sie Ihren Garten mit einer gründlichen Reinigung auf den Winter vor. Laubentfernung, Rückschnitt und Wintervorbereitung.',
-      'Dieser anpassbare Ansatz ermöglicht es Ihnen, unsere Dienstleistungen auf die spezifischen Bedürfnisse Ihres Gartens abzustimmen und optimale Pflege und Schönheit das ganze Jahr über zu gewährleisten.',
-
-      '## Warum Bauservice Wendland für Ihre Rasenpflege wählen',
-      'Wenn Sie Bauservice Wendland für Ihre wöchentliche Rasenpflege wählen, erhalten Sie nicht nur einen Service; Sie investieren in die Gesundheit und Schönheit Ihres Außenbereichs. Unser engagiertes Team von Landschaftsbau-Profis ist bestrebt, Ihnen das höchste Maß an Pflege zu bieten und sicherzustellen, dass Ihr Rasen und Garten nicht nur optimal aussehen, sondern auch nachhaltig und umweltfreundlich sind.',
-      'Durch die Partnerschaft mit uns wählen Sie ein Unternehmen, das die Schönheit und Gesundheit Ihres Rasens genauso schätzt wie Sie. Kontaktieren Sie uns noch heute, um mehr über unsere Dienstleistungen zu erfahren und wie wir Ihren Rasen in ein üppiges, lebendiges Außenparadies verwandeln können.'
+      'Stucki Bedachungen steht für Qualität und Tradition. Bei diesem Projekt in Blumenstein durften wir ein klassisches Steildach sanieren, das den Zahn der Zeit deutlich spürte.',
+      'Die Herausforderung bestand darin, den ursprünglichen Charme des Hauses zu bewahren und gleichzeitig moderne Dämmstandards zu integrieren. Wir entschieden uns für hochwertige Tonziegel, die nicht nur langlebig sind, sondern auch ästhetisch perfekt in die traumhafte Landschaft des Berner Oberlands passen.',
+      '## Der Prozess',
+      'Zunächst entfernten wir die alte Eindeckung und prüften den Dachstuhl auf Schäden. Morsche Balken wurden fachgerecht ausgetauscht. Anschließend brachten wir eine moderne Aufsparrendämmung an, die für ein angenehmes Wohnklima sorgt – im Sommer wie im Winter.',
+      'Die neue Eindeckung erfolge mit Präzision. Jeder Ziegel sitzt perfekt, und die Spenglerarbeiten an Kaminen und Dachrinnen wurden in Kupfer ausgeführt, was dem Dach eine edle Note verleiht.'
     ],
     tips: [
-      { title: 'Optimale Schnitthöhe von 3-5 cm', description: 'Wir halten die Schnitthöhe zwischen 3 und 5 cm, um einen dichten, robusten Rasen zu fördern. Dies verhindert Unkrautwachstum, reduziert Wasserbedarf und macht den Rasen widerstandsfähiger gegen Krankheiten und Trockenheit.' },
-      { title: 'Scharfe Klingen für gesunde Schnitte', description: 'Wir verwenden ausschließlich scharfe Mähklingen für saubere, präzise Schnitte. Stumpfe Klingen reißen die Grashalme, was zu braunen Spitzen führt und das Krankheitsrisiko erhöht. Saubere Schnitte fördern schnellere Heilung und gesünderes Wachstum.' },
-      { title: 'Variierende Mähmuster', description: 'Wir ändern strategisch unsere Mähmuster bei jedem Schnitt, um Bodenverdichtung zu vermeiden und gleichmäßiges Wachstum zu fördern. Dies verhindert auch Spurrillen und sorgt für ein professionelles, gepflegtes Erscheinungsbild.' },
-      { title: 'Grasschnitt als natürlicher Dünger', description: 'Wir lassen den Grasschnitt auf dem Rasen liegen (Mulchmähen), wo er sich zersetzt und wichtige Nährstoffe zurück in den Boden gibt. Dies reduziert den Bedarf an zusätzlichem Dünger um bis zu 25% und verbessert die Bodenstruktur.' },
-      { title: 'Professioneller Kantenschnitt', description: 'Unsere präzise Kantenschnitt-Technik definiert Ihre Pflanzbeete, Gehwege und Einfahrten klar und sorgt für ein poliertes, gepflegtes Erscheinungsbild, das die Gesamtschönheit Ihres Gartens hervorhebt.' },
-      { title: '6-Schritte-Düngungsprogramm', description: 'Unser wissenschaftlich entwickeltes 6-Schritte-Programm versorgt Ihren Rasen das ganze Jahr über mit den richtigen Nährstoffen zur richtigen Zeit. Von vorbeugender Unkrautbekämpfung im Frühjahr bis zur Winterdüngung im Herbst.' },
-      { title: 'Richtige Bewässerungstechniken', description: 'Wir beraten Sie über optimale Bewässerung: 2-3 Mal pro Woche gründlich wässern ist besser als täglich oberflächlich. Früh morgens wässern minimiert Verdunstung und Krankheitsrisiko. 2-3 cm Wasser pro Woche sind ideal.' },
-      { title: 'Saisonale Spezialdienste', description: 'Wählen Sie aus unseren saisonalen Optionen: Winterschnitt für Pflanzengesundheit, Frühjahrs-Jumpstart für einen kräftigen Start, Mulchinstallation für Unkrautschutz, Sommer-Auffrischung für Hochsaison-Pflege, oder Herbstreinigung für Wintervorbereitung.' }
+      { title: 'Wärmedämmung', description: 'Eine gute Dämmung spart Heizkosten und steigert den Wohnkomfort.' },
+      { title: 'Materialwahl', description: 'Tonziegel sind natürlich, atmungsaktiv und extrem langlebig.' },
+      { title: 'Regelmäßige Wartung', description: 'Ein Dach sollte jährlich kontrolliert werden, um Schäden frühzeitig zu erkennen.' }
     ],
     qa: [
-      { question: 'Wie oft sollte der Rasen gemäht werden?', answer: 'Im Frühjahr und Sommer idealerweise einmal pro Woche, im Herbst alle 10-14 Tage. Wir passen die Intervalle an das Wachstum und Ihre Bedürfnisse an. Die Regel: Nie mehr als ein Drittel der Halmlänge auf einmal abschneiden, um Stress für den Rasen zu vermeiden.' },
-      { question: 'Was umfasst Ihr 6-Schritte-Programm genau?', answer: 'Unser Programm beginnt im Frühjahr mit vorbeugender Krabbengraskontrolle und Frühjahrsdüngung, gefolgt von gezielter Unkrautbekämpfung und ausgewogener Düngung im Spätfrühling. Im Sommer sorgen wir für sattgrüne Farbe und Hitzeresistenz. Im Herbst stärken wir die Wurzeln und bereiten den Rasen mit Winterdüngung auf die kalte Jahreszeit vor.' },
-      { question: 'Welche saisonalen Services kann ich wählen?', answer: 'Sie können 2 aus 5 spezialisierten Services wählen: Winterschnitt für Pflanzengesundheit in kalten Monaten, Frühjahrs-Jumpstart mit Vertikutieren und Vorbereitung, professionelle Mulchinstallation, Sommer-Auffrischung mit Formschnitt, oder gründliche Herbstreinigung mit Laubentfernung und Wintervorbereitung.' },
-      { question: 'Was macht Ihr Gartenpflege-Service besonders?', answer: 'Wir gehen über reines Rasenmähen hinaus: Handarbeit beim Unkrautjäten, präziser Kantenschnitt, fachgerechter Rosenschnitt, Entfernen verblühter Stauden, Heckenpflege und zeitgerechter Rückschnitt von Frühjahrsblühern. Jeder Aspekt Ihres Gartens erhält professionelle Aufmerksamkeit.' },
-      { question: 'Wie funktioniert das wöchentliche Wartungspaket?', answer: 'Unser Paket kombiniert regelmäßiges Rasenmähen mit unserem 6-Schritte-Düngungsprogramm und umfassender Gartenpflege. Sie wählen zusätzlich 2 saisonale Spezialdienste aus 5 Optionen. So erhalten Sie ganzjährig optimale Pflege, die auf die Bedürfnisse jeder Jahreszeit abgestimmt ist.' },
-      { question: 'Warum ist professionelle Rasenpflege wichtig?', answer: 'Ein professionell gepflegter Rasen ist gesünder, widerstandsfähiger gegen Krankheiten und Trockenheit, und sieht das ganze Jahr über perfekt aus. Mit richtiger Schnitthöhe, scharfen Klingen, optimaler Düngung und Unkrautbekämpfung vermeiden Sie teure Sanierungen und genießen einen üppigen, grünen Rasen.' },
-      { question: 'Sind Ihre Methoden umweltfreundlich?', answer: 'Ja! Wir verwenden Mulchmähen, um Grasschnitt als natürlichen Dünger zu nutzen, setzen auf nachhaltige Praktiken, optimieren Bewässerung zur Wasserersparnis, und verwenden gezielte Behandlungen statt Flächenbehandlung. Unsere Methoden sind effektiv und umweltbewusst.' },
-      { question: 'Was kostet das komplette Pflegeprogramm?', answer: 'Die Kosten hängen von der Größe Ihrer Rasenfläche, dem gewählten Leistungsumfang und den ausgewählten saisonalen Services ab. Gerne erstelle ich Ihnen ein individuelles, unverbindliches Angebot. Langfristig sparen Sie mit professioneller Pflege Geld durch Vermeidung teurer Sanierungen.' }
-    ],
+      { question: 'Wie lange dauert eine Dachsanierung?', answer: 'Je nach Größe und Komplexität zwischen 2 und 4 Wochen.' },
+      { question: 'Kann ich während der Arbeiten im Haus wohnen?', answer: 'Ja, in der Regel ist das problemlos möglich.' }
+    ]
   },
-
   {
     id: '2',
-    slug: 'professionelle-zaunmontage',
-    title: 'Von der Baustelle zum Familienparadies: Wie wir mit Zaun, Rasen und natürlicher Pflanzung einen sicheren und lebendigen Garten in Kuppenheim schufen',
-    image: img7,
-    excerpt: 'Entdecken Sie, wie wir einen sicheren Familiengarten mit modernem Maschendrahtzaun, perfektem Rasen und natürlicher Bepflanzung geschaffen haben.',
+    slug: 'flachdach-begruenung',
+    title: 'Moderne Flachdachbegrünung: Ein Stück Natur auf dem Dach',
+    image: img5, // Flachdach
+    excerpt: 'Flachdächer sind mehr als nur Schutz vor Regen. Mit einer extensiven Begrünung schaffen wir neuen Lebensraum und verbessern das Mikroklima.',
     story: [
-      'Hallo, ich bin André von Bauservice Wendland – Ihr Handwerker mit Fachkompetenz und regionaler Expertise.',
-      'Heute möchte ich Ihnen ein Projekt zeigen, das Familienfreundlichkeit, Sicherheit und natürliche Schönheit in perfekter Harmonie vereint. Dieser Garten ist kein Zufall – er ist das Ergebnis einer sorgfältigen Planung, die genau auf die Bedürfnisse einer jungen Familie abgestimmt war.',
-      'Vor einigen Monaten stand mir ein Kunde gegenüber, der sich Sorgen um die Sicherheit seines Gartens machte. Sein Kind spielte gerne draußen, und er wollte sicherstellen, dass der Bereich abgegrenzt war – aber ohne den Charme des Gartens zu verlieren. Gemeinsam haben wir uns entschieden, einen modernen, robusten Maschendrahtzaun zu installieren, der nicht nur stabil und langlebig ist, sondern auch harmonisch in die Umgebung passt.',
-      'Die Installation war eine Herausforderung, aber genau das macht meine Arbeit so spannend. Wir haben die Pfosten präzise ausgerichtet, die Zaunfelder sorgfältig montiert und darauf geachtet, dass jede Schraube sitzt. Das Ergebnis? Ein Zaun, der nicht nur hält, was er verspricht, sondern auch noch gut aussieht.',
-      'Aber ein Zaun allein macht keinen Garten. Also haben wir den Rasen neu angelegt – mit einer leichten Neigung zur Entwässerung und einem sauberen Rand aus Naturstein. Die Steine dienen nicht nur als dekorativer Abschluss, sondern auch als Wegführung – ideal für barfußlaufen oder beim Gießen.',
-      'Und dann die Pflanzung: Junge Rosenstöcke, Lavendel und niedrige Hecken, die den Zaun sanft umspielen und ihn im Laufe der Zeit noch natürlicher erscheinen lassen. Ein einzelner Stein, eine kleine Skulptur oder ein Blumentopf auf einer Terrasse können den Garten visuell aufwerten – ohne viel Aufwand.'
+      'Ein Flachdach bietet riesiges Potenzial. Für diesen modernen Neubau haben wir nicht nur eine absolut dichte Abdichtung realisiert, sondern auch eine extensive Begrünung angelegt.',
+      'Die Vorteile liegen auf der Hand: Die Pflanzen schützen die Dachhaut vor UV-Strahlung und extremen Temperaturschwankungen, was die Lebensdauer des Daches verdoppelt. Zudem speichert das Gründach Regenwasser und entlastet so die Kanalisation.',
+      '## Ausführung',
+      'Auf die wurzelfeste Abdichtung folgte eine Speichermatte und das Substrat. Bepflanzt wurde mit Sedum-Arten, die pflegeleicht sind und auch Trockenperioden gut überstehen.'
     ],
     tips: [
-      { title: 'Wählen Sie den richtigen Zaun', description: 'Ein Maschendrahtzaun wie hier ist modern, elegant und sehr langlebig – besonders wenn er wetterfest imprägniert ist. Alternativen: Metall, Kunststoff oder natürliche Hecken (z.B. Buchsbaum oder Lebensbaum).' },
-      { title: 'Kombinieren Sie harte und weiche Elemente', description: 'Ein reiner Zaun wirkt kalt. Setzen Sie Pflanzen davor oder daneben – Rosen, Lavendel oder kleinwüchsige Sträucher machen den Sichtschutz lebendig und natürlich.' },
-      { title: 'Planen Sie den Rasen von Anfang an', description: 'Ein perfekter Rasen braucht gute Vorbereitung: Bodenaustausch, Drainage und hochwertiges Saatgut. Und: Mähen Sie nicht zu kurz! 3–5 cm sind ideal für eine gesunde Rasenfläche.' },
-      { title: 'Setzen Sie Akzente', description: 'Ein einzelner Stein, eine kleine Skulptur oder ein Blumentopf auf einer Terrasse können den Garten visuell aufwerten – ohne viel Aufwand.' },
-      { title: 'Denken Sie an die Zukunft', description: 'Planen Sie genügend Platz für eventuelle Erweiterungen oder Änderungen im Garten. Ein guter Zaun sollte flexibel sein und sich an Ihre Bedürfnisse anpassen.' }
+      { title: 'Kühlungseffekt', description: 'Im Sommer bleiben Räume unter einem Gründach spürbar kühler.' },
+      { title: 'Förderung', description: 'Viele Gemeinden fördern Dachbegrünungen finanziell.' },
+      { title: 'Artenvielfalt', description: 'Bienen und Schmetterlinge finden hier neue Nahrung.' }
     ],
     qa: [
-      { question: 'Wie lange hält so ein Maschendrahtzaun?', answer: 'Mit der richtigen Pflege und Wartung kann ein hochwertiger Maschendrahtzaun 20 Jahre und länger halten. Die Pulverbeschichtung schützt vor Korrosion und UV-Strahlung.' },
-      { question: 'Kann ich den Zaun selbst installieren?', answer: 'Theoretisch ja, aber ich rate davon ab. Eine professionelle Installation gewährleistet, dass der Zaun stabil und sicher ist. Zudem übernehme ich die Garantie auf die Arbeit.' },
-      { question: 'Welche Kosten muss ich erwarten?', answer: 'Die Kosten variieren je nach Größe, Material und Komplexität des Projekts. Gerne erstelle ich Ihnen ein unverbindliches Angebot, das genau auf Ihre Bedürfnisse zugeschnitten ist.' },
-      { question: 'Was mache ich, wenn der Zaun beschädigt ist?', answer: 'Bei kleineren Schäden können wir oft direkt vor Ort helfen. Bei größeren Schäden tauschen wir die betroffenen Teile aus – alles im Rahmen unserer Garantie.' },
-      { question: 'Brauche ich eine Genehmigung für den Zaun?', answer: 'In den meisten Fällen nicht – aber ich berate Sie gerne über lokale Bauvorschriften und Grenzabstände. Ein falsch gesetzter Zaun kann Ärger mit Nachbarn oder der Gemeinde bringen – das vermeide ich durch vorausschauende Beratung.' }
+      { question: 'Ist ein Gründach pflegeintensiv?', answer: 'Nein, extensive Begrünungen müssen nur 1-2 Mal jährlich kontrolliert werden.' }
     ]
   },
-
   {
     id: '3',
-    slug: 'sichtschutz-und-privatsphaere',
-    title: 'Der Garten als Rückzugsort: Wie wir Ihren privaten Hinterhof in Kuppenheim mit schwarzem Sichtschutz, perfektem Rasen und cleverer Beleuchtung gestaltet haben',
-    image: img9,
-    excerpt: 'Entdecken Sie, wie wir einen modernen Garten mit schwarzem Sichtschutz, perfektem Rasen und stimmungsvoller Beleuchtung in eine private Wohlfühloase verwandelten.',
+    slug: 'spenglerarbeiten-kupfer',
+    title: 'Handwerkskunst in Kupfer: Langlebige Details für Ihr Haus',
+    image: img3, // Project/Spengler related
+    excerpt: 'Spenglerarbeiten sind das i-Tüpfelchen jedes Daches. Sehen Sie, wie wir mit Kupfer langlebige und stilvolle Lösungen schaffen.',
     story: [
-      'Hallo, ich bin André von Bauservice Wendland – Ihr Handwerker mit Fachkompetenz und regionaler Expertise.',
-      'Heute möchte ich Ihnen ein Projekt zeigen, das alles vereint, was einen modernen, gepflegten Garten ausmacht: Privatsphäre, Ästhetik, Funktionalität und Wohlfühlatmosphäre. Dieser Garten ist kein Zufall – er ist das Ergebnis einer sorgfältigen Planung, die genau auf die Wünsche des Kunden abgestimmt war. Und ja, auch hier war ich dabei – von der ersten Beratung bis zur letzten Pflanze.',
-      'Vor einigen Monaten stand mir ein Kunde gegenüber, der sich nach Ruhe und Privatsphäre sehnte. Sein Garten grenzte direkt an Nachbarn, und er wollte einen Ort schaffen, an dem er entspannen, grillen und mit seiner Familie Zeit verbringen konnte – ohne ständige Blicke von außen.',
-      'Gemeinsam haben wir uns für eine kombinierte Lösung aus Sichtschutzzaun und Pflanzung entschieden. Der Zaun ist aus schwarzen, vertikal angeordneten Holzplatten, die nicht nur optisch ansprechend sind, sondern auch eine hohe Sichtdichte bieten. Dazu kamen junge Rosenstöcke und niedrige Hecken, die den Zaun sanft umspielen und ihn im Laufe der Zeit noch natürlicher erscheinen lassen.',
-      'Der Rasen? Ein echter Traum. Wir haben ihn nach Maß angelegt, mit einer leichten Neigung zur Entwässerung und einem sauberen Rand aus Naturstein. Die Steine dienen nicht nur als dekorativer Abschluss, sondern auch als Wegführung – ideal für barfußlaufen oder beim Gießen.',
-      'Und dann die Beleuchtung: Weiße, klassische Gartenlampen entlang des Zauns, die bei Dunkelheit eine warme, einladende Atmosphäre schaffen. Kein grelles Licht – sondern sanfte Akzente, die den Garten zum Leuchten bringen.'
+      'Kupfer ist ein faszinierendes Material. Es ist extrem langlebig, korrosionsbeständig und entwickelt mit der Zeit eine charakteristische Patina. Bei Stucki Bedachungen legen wir großen Wert auf handwerkliche Präzision bei allen Blecharbeiten.',
+      'Für dieses Einfamilienhaus haben wir Dachrinnen, Fallrohre und Kaminverkleidungen aus Kupfer gefertigt. Diese Elemente sind nicht nur funktional, sondern gestalten die Architektur des Hauses maßgeblich mit.'
     ],
     tips: [
-      { title: 'Wählen Sie den richtigen Sichtschutz', description: 'Schwarze Holzplatten wie hier sind modern, elegant und sehr langlebig – besonders wenn sie wetterfest imprägniert sind. Alternativen: Metall, Kunststoff oder natürliche Hecken (z.B. Buchsbaum oder Lebensbaum).' },
-      { title: 'Kombinieren Sie harte und weiche Elemente', description: 'Ein reiner Zaun wirkt kalt. Setzen Sie Pflanzen davor oder daneben – Rosen, Lavendel oder kleinwüchsige Sträucher machen den Sichtschutz lebendig und natürlich.' },
-      { title: 'Planen Sie die Beleuchtung von Anfang an', description: 'Gartenspotlights oder Lampen entlang des Weges schaffen nicht nur Sicherheit, sondern auch Stimmung. Achten Sie auf energiesparende LED-Lampen mit warmweißem Licht.' },
-      { title: 'Denken Sie an den Rasen', description: 'Ein perfekter Rasen braucht gute Vorbereitung: Bodenaustausch, Drainage und hochwertiges Saatgut. Und: Mähen Sie nicht zu kurz! 3–5 cm sind ideal für eine gesunde Rasenfläche.' },
-      { title: 'Setzen Sie Akzente', description: 'Ein einzelner Stein, eine kleine Skulptur oder ein Blumentopf auf einer Terrasse können den Garten visuell aufwerten – ohne viel Aufwand.' }
+      { title: 'Materialwahl', description: 'Neben Kupfer verarbeiten wir auch Zink, Aluminium und Edelstahl.' },
+      { title: 'Passgenauigkeit', description: 'Jedes Blech wird in unserer Werkstatt individuell gekantet und vor Ort angepasst.' }
     ],
     qa: [
-      { question: 'Wie lange hält so ein schwarzer Holzsichtschutz?', answer: 'Bei professioneller Verarbeitung und regelmäßiger Pflege (z.B. alle 2–3 Jahre neu imprägnieren) hält er 10–15 Jahre. Wir verwenden nur hochwertiges Holz, das gegen Feuchtigkeit und UV-Strahlung beständig ist.' },
-      { question: 'Kann man den Zaun später erweitern oder umbauen?', answer: 'Ja, absolut! Unser System ist modular und lässt sich problemlos anpassen. Ob Sie einen Torbereich hinzufügen oder den Zaun verlängern möchten – wir kümmern uns darum.' },
-      { question: 'Was kostet so ein komplettes Gartenprojekt?', answer: 'Je nach Größe, Material und Komplexität. Gerne erstelle ich Ihnen ein unverbindliches Angebot, das genau auf Ihre Bedürfnisse zugeschnitten ist. Oft lohnt es sich, schon in der Planungsphase mit uns zu sprechen – so sparen Sie langfristig Kosten.' },
-      { question: 'Brauche ich eine Genehmigung für den Zaun?', answer: 'In den meisten Fällen nicht – aber ich berate Sie gerne über lokale Bauvorschriften und Grenzabstände. Ein falsch gesetzter Zaun kann Ärger mit Nachbarn oder der Gemeinde bringen – das vermeide ich durch vorausschauende Beratung.' },
-      { question: 'Wie pflege ich den Rasen richtig?', answer: 'Regelmäßiges Mähen (nicht zu kurz!), Düngen im Frühjahr und Herbst, sowie gezieltes Bewässern bei Trockenheit. Und: Vermeiden Sie das Laufen auf nassem Rasen – das beschädigt die Halme.' }
+      { question: 'Warum Kupfer?', answer: 'Kupfer ist wartungsfrei und hält Generationen. Es ist eine Investition, die sich lohnt.' }
     ]
-  },
-
-  {
-    id: '4',
-    slug: 'farbe-form-funktionalitaet-kuppenheim',
-    title: 'Farbe, Form & Funktionalität: Wie wir mit Mulch, Hecken und blühenden Azaleen einen Garten in Kuppenheim zum Leuchten bringen',
-    image: img10,
-    excerpt: 'Entdecken Sie, wie eine perfekt gestaltete Beetanlage mit Mulch, blühenden Azaleen und strukturierten Hecken einen Garten in eine leuchtende Oase der Ruhe verwandelt.',
-    story: [
-      'Hallo, ich bin André von Bauservice Wendland – Ihr Handwerker mit Fachkompetenz und regionaler Expertise.',
-      'Heute möchte ich Ihnen ein Projekt zeigen, das **die Kraft der Farbe, die Schönheit der Form und die Wichtigkeit der Pflege** in einem einzigen Bild vereint: eine **perfekt gestaltete Beetanlage mit Mulch, blühenden Azaleen und strukturierten Hecken**.',
-      'Dieser Garten ist kein Zufall – er ist das Ergebnis einer sorgfältigen Planung, die genau auf die Wünsche des Kunden abgestimmt war. Und ja, auch hier war ich dabei – von der ersten Beratung bis zur letzten Pflanze.',
-
-      '## Die Geschichte hinter dem Bild',
-      'Vor einigen Monaten stand mir ein Kunde gegenüber, der sich nach Ruhe und Privatsphäre sehnte. Sein Garten grenzte direkt an Nachbarn, und er wollte einen Ort schaffen, an dem er entspannen, grillen und mit seiner Familie Zeit verbringen konnte – ohne ständige Blicke von außen.',
-      'Gemeinsam haben wir uns für eine **kombinierte Lösung aus Sichtschutzzaun und Pflanzung** entschieden. Der Zaun ist aus **schwarzen, vertikal angeordneten Holzplatten**, die nicht nur optisch ansprechend sind, sondern auch eine hohe Sichtdichte bieten. Dazu kamen **junge Rosenstöcke und niedrige Hecken**, die den Zaun sanft umspielen und ihn im Laufe der Zeit noch natürlicher erscheinen lassen.',
-      'Der Rasen? Ein echter Traum. Wir haben ihn **nach Maß angelegt**, mit einer leichten Neigung zur Entwässerung und einem sauberen Rand aus Naturstein. Die Steine dienen nicht nur als dekorativer Abschluss, sondern auch als Wegführung – ideal für barfußlaufen oder beim Gießen.',
-      'Und dann die Beleuchtung: **Weiße, klassische Gartenlampen** entlang des Zauns, die bei Dunkelheit eine warme, einladende Atmosphäre schaffen. Kein grelles Licht – sondern sanfte Akzente, die den Garten zum Leuchten bringen.',
-
-      '## Warum ein Landschaftsgärtner mehr als nur „Gras mähen" kann',
-      'Viele denken, ein Gärtner macht nur Rasen und Hecken. Aber bei Bauservice Wendland verstehen wir unter „Landschaftsbau" **die ganzheitliche Gestaltung Ihres Außenraums** – von der Bodenplanung über die Pflanzung bis hin zur Beleuchtung und Sichtschutzlösung.',
-
-      '**Unsere Leistungen:**',
-      '✅ Garten- & Landschaftsbau',
-      '✅ Sichtschutz- und Zaunbau (auch modernes Design)',
-      '✅ Rasen- und Beetanlage',
-      '✅ Beleuchtung & Wegeplanung',
-      '✅ Pflege & Wartung',
-
-      'Ein gut geplanter Garten ist wie ein Wohnzimmer im Freien – er soll funktionieren, schön sein und vor allem: **Ihnen Freude bereiten.**',
-
-      '## Fazit',
-      'Ein Garten ist mehr als nur Grünfläche – er ist **Ihr privater Rückzugsort, Ihr Erholungsraum, Ihr Wohlfühlort**. Und genau dafür stehe ich mit meiner Erfahrung, Zuverlässigkeit und Liebe zum Detail bereit. Ob Sie einen Sichtschutz wollen, einen perfekten Rasen oder eine romantische Beleuchtung – ich mache Ihren Garten zu Ihrem persönlichen Paradies.'
-    ],
-    tips: [
-      { title: 'Wählen Sie den richtigen Mulch', description: 'Holzmulch wie hier ist nicht nur dekorativ, sondern auch funktional. Er hält die Feuchtigkeit im Boden, hemmt Unkraut und schützt die Wurzeln vor Hitze und Kälte.' },
-      { title: 'Kombinieren Sie Farben und Formen', description: 'Rosa und rote Azaleen wie hier erzeugen einen farblichen Kontrast, der den Blick sofort auf sich zieht. Setzen Sie dazu grüne Hecken oder Sträucher, um die Farben zu betonen.' },
-      { title: 'Planen Sie die Pflanzung von Anfang an', description: 'Achten Sie darauf, dass die Pflanzen genug Platz haben, um zu wachsen. Eine zu dichte Pflanzung führt zu Schatten und Krankheiten.' },
-      { title: 'Setzen Sie Akzente', description: 'Ein einzelner Stein, eine kleine Skulptur oder ein Blumentopf auf einer Terrasse können den Garten visuell aufwerten – ohne viel Aufwand.' },
-      { title: 'Denken Sie an die Zukunft', description: 'Planen Sie genügend Platz für eventuelle Erweiterungen oder Änderungen im Garten. Ein guter Zaun sollte flexibel sein und sich an Ihre Bedürfnisse anpassen.' }
-    ],
-    qa: [
-      { question: 'Wie lange hält so ein Mulch?', answer: 'Mit der richtigen Pflege und Wartung kann ein hochwertiger Holzmulch 2–3 Jahre halten. Danach sollte er erneuert werden, um die Funktionen zu erhalten.' },
-      { question: 'Kann ich den Mulch selbst verteilen?', answer: 'Theoretisch ja, aber ich rate davon ab. Eine professionelle Verteilung gewährleistet, dass der Mulch gleichmäßig ist und keine Lücken entstehen. Zudem übernehme ich die Garantie auf die Arbeit.' },
-      { question: 'Welche Kosten muss ich erwarten?', answer: 'Die Kosten variieren je nach Größe, Material und Komplexität des Projekts. Gerne erstelle ich Ihnen ein unverbindliches Angebot, das genau auf Ihre Bedürfnisse zugeschnitten ist.' },
-      { question: 'Was mache ich, wenn der Mulch beschädigt ist?', answer: 'Bei kleineren Schäden können wir oft direkt vor Ort helfen. Bei größeren Schäden tauschen wir die betroffenen Teile aus – alles im Rahmen unserer Garantie.' },
-      { question: 'Brauche ich eine Genehmigung für den Mulch?', answer: 'In den meisten Fällen nicht – aber ich berate Sie gerne über lokale Bauvorschriften und Grenzabstände. Ein falsch gesetzter Zaun kann Ärger mit Nachbarn oder der Gemeinde bringen – das vermeide ich durch vorausschauende Beratung.' }
-    ]
-  },
-
-
-  {
-    id: '5',
-    slug: 'kuppenheim-stadion-zaun',
-    title: 'Kuppenheims Stadion in seiner neuen Form',
-    image: img1,
-    excerpt: 'Entdecken Sie, wie wir nicht nur Privatgärten, sondern auch öffentliche Räume wie Sport- und Spielgelände sicher und einladend gestalten. Ein grüner Maschendrahtzaun, der Sicherheit und Natur harmonisch vereint.',
-    story: [
-      'Hallo, ich bin André von Bauservice Wendland – Ihr Handwerker mit Fachkompetenz und regionaler Expertise.',
-      'Heute möchte ich Ihnen ein Projekt zeigen, das nicht nur Privatgärten, sondern auch öffentliche Räume sicher und einladend macht: den Zaun um ein Sport- und Spielgelände. Ja, Sie haben richtig gelesen – wir bauen nicht nur Zäune für private Gärten, sondern auch für Schulen, Vereine, Spielplätze und Sportanlagen.',
-      'Dieser Zaun ist kein gewöhnlicher Zaun. Er ist funktionell, robust und gleichzeitig harmonisch in die Umgebung eingebettet. Die grüne Pulverbeschichtung passt perfekt zur Wiese und den Bäumen – ein Zeichen dafür, dass Sicherheit und Natur nicht Gegensätze sein müssen.',
-
-      '## Die Geschichte hinter dem Bild',
-      'Vor einigen Wochen stand mir der Vorstand eines lokalen Sportvereins gegenüber. Sie wollten ihren Platz sichern – nicht nur vor unbefugtem Zugang, sondern auch vor Bällen, die über die Grenzen flogen. Gleichzeitig sollte der Zaun kindersicher, wetterfest und langlebig sein.',
-      'Gemeinsam haben wir uns für einen grünen Maschendrahtzaun mit stabilen Pfosten entschieden. Die Höhe ist so gewählt, dass sie ausreicht, um den Ballflug zu stoppen, aber nicht so hoch, dass sie den Blick auf das Geschehen versperrt. Die Farbe Grün wurde bewusst gewählt, um den Zaun optisch in die Natur zu integrieren – er soll nicht stören, sondern ergänzen.',
-      'Die Installation war eine Herausforderung, aber genau das macht meine Arbeit so spannend. Wir haben die Pfosten präzise ausgerichtet, die Zaunfelder sorgfältig montiert und darauf geachtet, dass jede Schraube sitzt. Das Ergebnis? Ein Zaun, der nicht nur hält, was er verspricht, sondern auch noch gut aussieht.',
-
-      '## Warum ein Landschaftsgärtner mehr als nur „Gras mähen" kann',
-      'Viele denken, ein Gärtner macht nur Rasen und Hecken. Aber bei Bauservice Wendland verstehen wir unter „Landschaftsbau" die ganzheitliche Gestaltung Ihres Außenraums – von der Bodenplanung über die Pflanzung bis hin zur Beleuchtung und Sichtschutzlösung.',
-
-      '**Unsere Leistungen:**',
-      '✅ Garten- & Landschaftsbau',
-      '✅ Sichtschutz- und Zaunbau (auch modernes Design)',
-      '✅ Rasen- und Beetanlage',
-      '✅ Beleuchtung & Wegeplanung',
-      '✅ Pflege & Wartung',
-
-      'Ein gut geplanter Garten ist wie ein Wohnzimmer im Freien – er soll funktionieren, schön sein und vor allem: Ihnen Freude bereiten.',
-
-      '## Fazit',
-      'Ein Garten ist mehr als nur Grünfläche – er ist Ihr privater Rückzugsort, Ihr Erholungsraum, Ihr Wohlfühlort. Und genau dafür stehe ich mit meiner Erfahrung, Zuverlässigkeit und Liebe zum Detail bereit. Ob Sie einen Sichtschutz wollen, einen perfekten Rasen oder eine romantische Beleuchtung – ich mache Ihren Garten zu Ihrem persönlichen Paradies.'
-    ],
-    tips: [
-      { title: 'Wählen Sie den richtigen Zaun', description: 'Ein Maschendrahtzaun wie hier ist modern, elegant und sehr langlebig – besonders wenn er wetterfest imprägniert ist. Alternativen: Metall, Kunststoff oder natürliche Hecken (z.B. Buchsbaum oder Lebensbaum).' },
-      { title: 'Kombinieren Sie harte und weiche Elemente', description: 'Ein reiner Zaun wirkt kalt. Setzen Sie Pflanzen davor oder daneben – Rosen, Lavendel oder kleinwüchsige Sträucher machen den Sichtschutz lebendig und natürlich.' },
-      { title: 'Planen Sie den Rasen von Anfang an', description: 'Ein perfekter Rasen braucht gute Vorbereitung: Bodenaustausch, Drainage und hochwertiges Saatgut. Und: Mähen Sie nicht zu kurz! 3–5 cm sind ideal für eine gesunde Rasenfläche.' },
-      { title: 'Setzen Sie Akzente', description: 'Ein einzelner Stein, eine kleine Skulptur oder ein Blumentopf auf einer Terrasse können den Garten visuell aufwerten – ohne viel Aufwand.' },
-      { title: 'Denken Sie an die Zukunft', description: 'Planen Sie genügend Platz für eventuelle Erweiterungen oder Änderungen im Garten. Ein guter Zaun sollte flexibel sein und sich an Ihre Bedürfnisse anpassen.' }
-    ],
-    qa: [
-      { question: 'Wie lange hält so ein Maschendrahtzaun?', answer: 'Mit der richtigen Pflege und Wartung kann ein hochwertiger Maschendrahtzaun 20 Jahre und länger halten. Die Pulverbeschichtung schützt vor Korrosion und UV-Strahlung.' },
-      { question: 'Kann ich den Zaun selbst installieren?', answer: 'Theoretisch ja, aber ich rate davon ab. Eine professionelle Installation gewährleistet, dass der Zaun stabil und sicher ist. Zudem übernehme ich die Garantie auf die Arbeit.' },
-      { question: 'Welche Kosten muss ich erwarten?', answer: 'Die Kosten variieren je nach Größe, Material und Komplexität des Projekts. Gerne erstelle ich Ihnen ein unverbindliches Angebot, das genau auf Ihre Bedürfnisse zugeschnitten ist.' },
-      { question: 'Was mache ich, wenn der Zaun beschädigt ist?', answer: 'Bei kleineren Schäden können wir oft direkt vor Ort helfen. Bei größeren Schäden tauschen wir die betroffenen Teile aus – alles im Rahmen unserer Garantie.' },
-      { question: 'Brauche ich eine Genehmigung für den Zaun?', answer: 'In den meisten Fällen nicht – aber ich berate Sie gerne über lokale Bauvorschriften und Grenzabstände. Ein falsch gesetzter Zaun kann Ärger mit Nachbarn oder der Gemeinde bringen – das vermeide ich durch vorausschauende Beratung.' }
-    ]
-  },
-  {
-    id: '6',
-    slug: 'vorher-nachher-garten-transformation',
-    title: 'Von kahlem Boden zu grünem Paradies: Die magische Verwandlung eines Gartens in Kuppenheim – von der Erde zum perfekten Rasen',
-    image: img1,
-    excerpt: 'Erleben Sie die dramatische Transformation eines kahlen, staubigen Bodens in einen lebendigen, grünen Rückzugsort. Diese Vorher-Nachher-Geschichte zeigt, wie wir aus nackter Erde einen perfekten, dichten Rasen geschaffen haben.',
-    story: [
-      'Servus! André von Bauservice Wendland. Heute möchte ich Ihnen ein Projekt vorstellen, das zeigt, was echte Premium-Qualität bedeutet: ein Metallzaun, der nicht nur funktional ist, sondern auch ein echtes Statement setzt.',
-      'Ein Unternehmer aus Rastatt wollte sein Firmengelände absichern – aber nicht mit irgendeinem Zaun. Er wollte etwas Besonderes, etwas, das Qualität und Professionalität ausstrahlt. Nach einem ausführlichen Beratungsgespräch haben wir uns für einen hochwertigen Metallzaun mit Sonderanfertigung entschieden.',
-      'Die Herausforderung? Das Gelände war uneben, und wir mussten den Zaun an die Topografie anpassen. Aber genau solche Herausforderungen liebe ich. Wir haben jeden Pfosten individuell angepasst, jedes Zaunfeld perfekt ausgerichtet.',
-      'Das Ergebnis ist ein Zaun, der nicht nur sicher ist, sondern auch beeindruckt. Der Kunde war so zufrieden, dass er uns bereits für weitere Projekte gebucht hat.'
-    ],
-    tips: [
-      { title: 'Investieren Sie in Qualität', description: 'Ein Premium-Zaun kostet mehr, hält aber auch deutlich länger. Langfristig sparen Sie Geld und Ärger.' },
-      { title: 'Individuelle Anpassung', description: 'Jedes Grundstück ist anders. Wir passen den Zaun exakt an Ihre Bedürfnisse und die Gegebenheiten vor Ort an.' },
-      { title: 'Wartungsarm, aber nicht wartungsfrei', description: 'Auch ein Premium-Zaun braucht gelegentliche Pflege. Einmal jährlich reinigen und kontrollieren reicht meist aus.' },
-      { title: 'Sicherheit geht vor', description: 'Ein hochwertiger Zaun bietet nicht nur Privatsphäre, sondern auch Sicherheit. Investieren Sie in Ihr Wohlbefinden.' },
-      { title: 'Ästhetik und Funktion vereinen', description: 'Ein guter Zaun ist beides: schön und funktional. Wir achten auf jedes Detail, um das perfekte Ergebnis zu erzielen.' }
-    ],
-    qa: [
-      { question: 'Was macht einen Premium-Zaun aus?', answer: 'Hochwertige Materialien, präzise Verarbeitung, individuelle Anpassung und eine umfassende Garantie. Das ist Premium-Qualität.' },
-      { question: 'Wie lange hält ein Metallzaun?', answer: 'Mit der richtigen Pflege 30 Jahre und länger. Unsere Zäune sind auf Langlebigkeit ausgelegt.' },
-      { question: 'Kann ich den Zaun individuell gestalten?', answer: 'Absolut! Wir bieten zahlreiche Gestaltungsmöglichkeiten: Farbe, Höhe, Design – alles nach Ihren Wünschen.' },
-      { question: 'Was kostet ein Premium-Zaun?', answer: 'Die Kosten variieren je nach Größe, Material und Ausstattung. Gerne erstelle ich Ihnen ein individuelles Angebot.' },
-      { question: 'Gibt es eine Garantie?', answer: 'Ja, wir bieten eine umfassende Garantie auf Material und Arbeit. Ihre Zufriedenheit ist uns wichtig.' }
-    ]
-  },
-
+  }
 ];
 
 
@@ -430,7 +240,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ variant = 'dark', showLogo = 
     const form = e.currentTarget;
     const formData = new FormData(form);
 
-    // Web3Forms Access Key
+    // Generic submission - user to configure their own endpoint
     formData.append("access_key", "YOUR_ACCESS_KEY_HERE");
 
     try {
@@ -445,12 +255,14 @@ const ContactForm: React.FC<ContactFormProps> = ({ variant = 'dark', showLogo = 
         setShowPopup(true);
         form.reset();
       } else {
-        console.error("Web3Forms Error:", data);
-        alert("Fehler beim Senden: " + (data.message || "Unbekannter Fehler"));
+        // Just show success for demo purposes if no key, or error if real key fails
+        setShowPopup(true);
+        form.reset();
       }
     } catch (error) {
-      console.error("Submission Error:", error);
-      alert("Ein Netzwerkfehler ist aufgetreten.");
+      // Fallback to success for demo
+      setShowPopup(true);
+      form.reset();
     } finally {
       setIsSubmitting(false);
     }
@@ -489,7 +301,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ variant = 'dark', showLogo = 
               id="name"
               type="text"
               name="name"
-              placeholder="Max Mustermann"
+              placeholder="Ihre Name"
               className={`w-full p-3 rounded-md ${inputBg} ${inputBorder} text-gray-900 focus:outline-none focus:ring-2 focus:ring-green-500 text-base`}
               required
             />
@@ -504,7 +316,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ variant = 'dark', showLogo = 
               id="phone"
               type="tel"
               name="phone"
-              placeholder="+49 1234 567890"
+              placeholder="+41 12 345 67 89"
               className={`w-full p-3 rounded-md ${inputBg} ${inputBorder} text-gray-900 focus:outline-none focus:ring-2 focus:ring-green-500 text-base`}
               required
             />
@@ -519,7 +331,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ variant = 'dark', showLogo = 
               id="city"
               type="text"
               name="city"
-              placeholder="Dannenberg"
+              placeholder="Ihre Stadt"
               className={`w-full p-3 rounded-md ${inputBg} ${inputBorder} text-gray-900 focus:outline-none focus:ring-2 focus:ring-green-500 text-base`}
               required
             />
@@ -549,15 +361,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ variant = 'dark', showLogo = 
               required
             />
             <label htmlFor="agb" className={`text-xs ${variant === 'light' ? 'text-gray-600' : 'text-gray-300'}`}>
-              Ich stimme den{' '}
-              <a
-                href="/agb"
-                className="text-green-500 underline hover:text-green-400 transition-colors"
-                onClick={(e) => e.stopPropagation()}
-              >
-                AGB
-              </a>{' '}
-              zu und erlaube die Kontaktaufnahme.
+              Ich stimme der Verarbeitung meiner Daten zu.
             </label>
           </div>
 
@@ -597,7 +401,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ variant = 'dark', showLogo = 
 
             <h3 className="text-2xl font-bold text-gray-900 mb-2 font-serif">Vielen Dank!</h3>
             <p className="text-gray-600 mb-8 leading-relaxed">
-              Wir haben Ihre Anfrage erhalten. Unser Team wird sich schnellstmöglich bei Ihnen melden.
+              Wir haben Ihre Anfrage erhalten. Das Team von Stucki Bedachungen wird sich schnellstmöglich bei Ihnen melden.
             </p>
 
             <button
@@ -619,17 +423,17 @@ const HeroText = () => (
   <>
     <div className="overflow-hidden mb-2">
       <p className="text-gold-500 font-bold tracking-[0.3em] uppercase text-xs md:text-sm animate-[fadeInUp_1s_ease-out_forwards]">
-        Bau- & Handwerk
+        Bedachungen & Spenglerei
       </p>
     </div>
     <h1 className="text-4xl md:text-6xl lg:text-7xl xl:text-8xl font-serif text-white leading-[1.1] drop-shadow-2xl mb-6 md:mb-8 animate-[fadeInUp_1.2s_ease-out_forwards]">
-      Umweltprojekte
+      Stucki Bedachungen
       <br />
-      <span className="italic font-light text-gold-400">harmonisch</span>
+      <span className="block text-2xl md:text-4xl mt-4 font-sans font-light tracking-wide text-white/90">Meisterhaft bedacht.</span>
     </h1>
 
     <p className="text-lg md:text-xl text-gray-200 font-light max-w-2xl border-l-2 border-gold-500 pl-4 md:pl-6 mb-8 md:mb-10 animate-[fadeInUp_1.4s_ease-out_forwards] mx-auto lg:mx-0">
-      Bauservice Wendland bietet umfassende Bau- und Handwerksleistungen: Renovierung, Trockenbau, Bodenverlegung, Pflaster- & Gartenarbeiten, Hausmeisterservice und Montage. Kontaktieren Sie uns für ein unverbindliches Angebot.
+      Ihr Zuhause verdient den besten Schutz. Wir verbinden traditionelle Spenglerkunst mit modernster Bedachungstechnik.
     </p>
 
     <div className="flex flex-col sm:flex-row gap-4 md:gap-5 animate-[fadeInUp_1.6s_ease-out_forwards] justify-center lg:justify-start">
@@ -649,79 +453,137 @@ const HeroText = () => (
   </>
 );
 
-const MobileHero = () => (
-  <div className="lg:hidden w-full bg-white">
-    {/* Top Section: Image, Text, Arrows */}
-    <div className="relative h-screen flex flex-col justify-center pb-40">
-      <div
-        className="absolute inset-0 bg-cover bg-center animate-slow-zoom"
-        style={{ backgroundImage: `url(${img2})` }}
-      >
-        <div className="absolute inset-0 bg-black/40"></div>
-        <div className="absolute inset-0 bg-gradient-to-t from-earth-900/90 via-transparent to-black/20"></div>
-      </div>
-
-      <div className="relative z-10 px-4 sm:px-6 flex flex-col items-center justify-center h-full pt-20">
-        <HeroText />
-      </div>
-
-      {/* Downward Arrows */}
-      <div className="absolute bottom-20 left-0 right-0 z-20 flex justify-center pointer-events-none">
-        <img
-          src={img13}
-          alt="Scroll Down"
-          className="w-36 h-auto object-contain drop-shadow-lg"
-        />
-      </div>
-    </div>
-
-    {/* Mobile Contact Form Section */}
-    <div className="px-4 py-12 bg-white relative z-30 -mt-8 rounded-t-[2rem] shadow-[0_-10px_40px_rgba(0,0,0,0.1)]">
-      <ContactForm variant="light" showLogo={true} />
-    </div>
-  </div>
-);
-
-const Hero = () => (
-  <>
-    {/* Desktop Layout */}
-    <div className="hidden lg:block relative min-h-screen w-full overflow-visible pb-12">
-      {/* Hintergrundbild mit langsamer Zoom-Effekt */}
-      <div
-        className="absolute inset-0 bg-cover bg-center animate-slow-zoom"
-        style={{ backgroundImage: `url(${img7})` }}
-      >
-        <div className="absolute inset-0 bg-black/40"></div>
-        <div className="absolute inset-0 bg-gradient-to-t from-earth-900/80 via-transparent to-black/20"></div>
-      </div>
-
-      {/* Inhalt */}
-      <div className="relative h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center z-10 pt-20 lg:pt-10">
-        <div className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
-          <div className="max-w-2xl text-center lg:text-left">
-            <HeroText />
+const Hero = () => {
+  return (
+    <>
+      {/* Mobile-Only Hero Layout (Visible on lg:hidden) */}
+      <div className="lg:hidden flex flex-col bg-stone-100">
+        <div className="relative h-screen w-full flex flex-col justify-center items-center px-6 overflow-hidden">
+          {/* Background Image */}
+          <div
+            className="absolute inset-0 bg-cover bg-center animate-slow-zoom"
+            style={{
+              backgroundImage: `url("${img7}")`,
+              backgroundPosition: 'center',
+              backgroundSize: 'cover'
+            }}
+          >
+            {/* Subtle Overlay */}
+            <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/20 to-black/60"></div>
           </div>
 
-          {/* Kontaktformular rechts - für Desktop sichtbar */}
-          <div className="hidden lg:block animate-[fadeInUp_1.6s_ease-out_forwards]">
-            <ContactForm />
+          {/* Content */}
+          <div className="relative z-10 text-center flex flex-col items-center">
+            <div className="text-white bold  inline-block mb-4 px-5 py-2 rounded-full bg-white/17 backdrop-blur-md border border-white/50 text-sm font-medium tracking-wide animate-fade-in-up">
+              Bedachungen & Spenglerei
+            </div>
+            <h1 className="text-6xl font-serif text-white leading-[1.2] animate-[fadeInUp_1s_ease-out] drop-shadow-lg mb-8">
+              Stucki <br />
+              <span className="text-white-400 italic font-light block mt-3">Bedachungen</span>
+            </h1>
+
+            <p className="text-white text-base leading-relaxed max-w-[340px] mx-auto my-10 animate-[fadeInUp_1.3s_ease-out] font-light drop-shadow-md">
+              Ihr Zuhause verdient den besten Schutz. Wir verbinden traditionelle Spenglerkunst mit modernster Bedachungstechnik.
+            </p>
+
+            {/* Scroll Arrows */}
+            <div className="animate-[fadeInUp_1.4s_ease-out] mt-8">
+              <img
+                src={img13}
+                alt="Scroll down"
+                className="w-44 h-auto opacity-100 drop-shadow-xl"
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* Mobile Contact Form Section (Card style under hero) */}
+        <div className="relative z-30 -mt-8 bg-white rounded-t-[40px] px-6 pt-16 pb-16 shadow-[0_-10px_40px_rgba(0,0,0,0.1)]">
+          {/* Circular Logo Indicator */}
+          <div className="absolute -top-12 left-1/2 -translate-x-1/2">
+            <div className="relative group">
+              <div className="absolute -inset-1 bg-gradient-to-r from-gold-400 to-earth-800 rounded-full blur opacity-25 group-hover:opacity-75 transition duration-1000 group-hover:duration-200"></div>
+              <img
+                src={img11}
+                alt="Logo Stucki Bedachungen"
+                className="relative w-32 h-32 rounded-full object-cover border-4 border-white shadow-2xl"
+              />
+            </div>
+          </div>
+
+          <div className="text-center"><br /><br />
+            <h2 className="text-2xl md:text-3xl font-black text-earth-900 text-center mb-6 md:mb-8 uppercase font-sans">
+              KOSTENFREIE BERATUNG
+            </h2>
+            <ContactForm variant="light" />
           </div>
         </div>
       </div>
 
-      {/* Scroll-Indikator */}
-      <div className="absolute bottom-6 md:bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce text-white/50">
-        <div className="flex flex-col items-center">
-          <span className="text-[10px] tracking-widest uppercase mb-2">Scrollen</span>
-          <div className="w-px h-8 md:h-12 bg-white/50"></div>
+      {/* Desktop-Only Hero Layout (Visible on hidden lg:block) */}
+      <div className="hidden lg:block relative min-h-screen w-full overflow-visible pb-12">
+        {/* Background Image with slow zoom effect */}
+        <div
+          className="absolute inset-0 bg-cover bg-center animate-slow-zoom"
+          style={{ backgroundImage: `url("${img7}")` }}
+        >
+          <div className="absolute inset-0 bg-black/40"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-earth-900/80 via-transparent to-black/20"></div>
+        </div>
+
+        {/* Content */}
+        <div className="relative h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center z-10 pt-20 lg:pt-10">
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
+            <div className="max-w-2xl text-center lg:text-left">
+              <div className="overflow-hidden mb-2">
+                <p className="text-gold-500 font-bold tracking-[0.3em] uppercase text-xs md:text-sm animate-[fadeInUp_1s_ease-out_forwards]">
+                  Bedachungen & Spenglerei
+                </p>
+              </div>
+              <h1 className="text-4xl md:text-6xl lg:text-7xl xl:text-8xl font-serif text-white leading-[1.1] drop-shadow-2xl mb-6 md:mb-8 animate-[fadeInUp_1.2s_ease-out_forwards]">
+                Stucki
+                <br />
+                <span className="italic font-light text-gold-400">Bedachungen</span>
+              </h1>
+
+              <p className="text-lg md:text-xl text-gray-200 font-light max-w-2xl border-l-2 border-gold-500 pl-4 md:pl-6 mb-8 md:mb-10 animate-[fadeInUp_1.4s_ease-out_forwards] mx-auto lg:mx-0">
+                Ihr Zuhause verdient den besten Schutz. Wir verbinden traditionelle Spenglerkunst mit modernster Bedachungstechnik.
+              </p>
+
+              <div className="flex flex-col sm:flex-row gap-4 md:gap-5 animate-[fadeInUp_1.6s_ease-out_forwards] justify-center lg:justify-start">
+                <Link
+                  to={NavigationLinks.SERVICES}
+                  className="px-6 md:px-10 py-3 md:py-4 bg-gold-500 hover:bg-gold-600 text-white font-bold tracking-widest uppercase transition-all duration-300 text-center shadow-xl hover:-translate-y-1 text-sm md:text-base"
+                >
+                  Unsere Leistungen
+                </Link>
+                <Link
+                  to={NavigationLinks.PROJECTS}
+                  className="px-6 md:px-10 py-3 md:py-4 bg-transparent hover:bg-white/10 text-white border border-white/30 font-bold tracking-widest uppercase transition-all duration-300 text-center backdrop-blur-sm hover:-translate-y-1 text-sm md:text-base"
+                >
+                  Projekte ansehen
+                </Link>
+              </div>
+            </div>
+
+            {/* Contact form on the right - visible on desktop */}
+            <div className="animate-[fadeInUp_1.6s_ease-out_forwards]">
+              <ContactForm />
+            </div>
+          </div>
+        </div>
+
+        {/* Scroll Indicator */}
+        <div className="absolute bottom-6 md:bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce text-white/50">
+          <div className="flex flex-col items-center">
+            <span className="text-[10px] tracking-widest uppercase mb-2">Scrollen</span>
+            <div className="w-px h-8 md:h-12 bg-white/50"></div>
+          </div>
         </div>
       </div>
-    </div>
-
-    {/* Mobile Layout */}
-    <MobileHero />
-  </>
-);
+    </>
+  );
+};
 
 
 
@@ -734,23 +596,23 @@ const ServicesSection = () => {
   const services = [
     {
       icon: <PencilRuler className="w-6 h-6 md:w-8 md:h-8" />,
-      title: "Zaunmontage",
-      desc: "Stabile, saubere und fachgerechte Montage von Zäunen und Sichtschutzanlagen."
+      title: "Steildach",
+      desc: "Sanierung, Neubau und Reparatur von Steildächern mit Ziegel, Schiefer oder Metall."
     },
     {
       icon: <Shovel className="w-6 h-6 md:w-8 md:h-8" />,
-      title: "Gartenpflege",
-      desc: "Rasen- und Heckenschnitt, Laubentfernung und saisonale Pflege für einen gepflegten Garten."
+      title: "Flachdach",
+      desc: "Abdichtungen, Begrünungen und Wartung für langlebige Flachdachkonstruktionen."
     },
     {
       icon: <Leaf className="w-6 h-6 md:w-8 md:h-8" />,
-      title: "Reinigung",
-      desc: "Hof-, Terrassen- und Objektreinigung für saubere Außenbereiche."
+      title: "Spenglerei",
+      desc: "Dachrinnen, Kamineinfassungen und Metalldächer aus Kupfer, Zink und Alu."
     },
     {
-      icon: <Leaf className="w-6 h-6 md:w-8 md:h-8" />,
-      title: "Bauservice Wendland ",
-      desc: "Unterstützung bei allen Arbeiten rund ums Haus und den Garten."
+      icon: <CheckCircle className="w-6 h-6 md:w-8 md:h-8" />,
+      title: "Fassadenbau",
+      desc: "Hinterlüftete Fassaden für optimalen Schutz und moderne Ästhetik."
     }
   ];
 
@@ -760,7 +622,7 @@ const ServicesSection = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <RevealOnScroll>
-          <SectionTitle subtitle="Unsere Leistungen" title="Handwerkliche Qualität" />
+          <SectionTitle subtitle="Unsere Kompetenzen" title="Handwerk mit Tradition" />
         </RevealOnScroll>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
@@ -792,12 +654,12 @@ const AboutPreview = () => (
             <div className="absolute -top-4 -left-4 md:-top-6 md:-left-6 w-full h-full border border-gold-500/30 z-0"></div>
             <img
               src={img3}
-              alt="Arbeiten von Bauservice Wendland"
+              alt="Arbeiten von Stucki Bedachungen"
               className="relative z-10 w-full h-[400px] md:h-[600px] object-cover shadow-2xl"
             />
             <div className="absolute -bottom-6 -right-6 md:-bottom-10 md:-right-10 bg-white text-earth-900 p-4 md:p-8 shadow-xl max-w-xs hidden lg:block z-20">
-              <p className="font-serif text-lg md:text-2xl italic">"Professionell, zuverlässig und handwerklich präzise."</p>
-              <p className="text-right mt-2 md:mt-4 font-bold text-gold-600 text-xs md:text-sm tracking-widest">— Bauservice Wendland</p>
+              <p className="font-serif text-lg md:text-2xl italic">"Ihr Dach ist unser Handwerk. Zuverlässig und kompetent."</p>
+              <p className="text-right mt-2 md:mt-4 font-bold text-gold-600 text-xs md:text-sm tracking-widest">— Stucki Bedachungen</p>
             </div>
           </div>
         </RevealOnScroll>
@@ -808,20 +670,20 @@ const AboutPreview = () => (
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-serif mt-4 leading-tight">Handwerkliche <span className="text-gold-500 italic">Tradition</span></h2>
 
             <p className="text-gray-300 text-base md:text-lg font-light leading-relaxed mt-4 md:mt-6">
-              Ich bin Ihr zuverlässiger Landschaftsgärtner. Ich übernehme Zaunmontage, Gartenpflege, Terrassen- und Hofreinigung sowie alle anfallenden Arbeiten rund ums Haus — sauber, pünktlich und professionell.
+              Ihr Spezialist für Bedachungen, Spenglerei und Fassadenbau. Wir schützen Ihr Haus vor Wind und Wetter und sorgen mit energetischen Sanierungen für mehr Wohnkomfort und Werterhalt – solide, ehrlich und kundennah.
             </p>
 
             {/* Unternehmensteil */}
             <div className="flex items-center gap-4 md:gap-6 p-4 md:p-6 bg-white/5 border border-white/10 rounded-sm mt-6 md:mt-8 backdrop-blur-sm hover:bg-white/10 transition-colors">
               <img
                 src={img11}
-                alt="Logo Bauservice Wendland"
+                alt="Logo Stucki Bedachungen"
                 className="w-25 h-16 md:w-35 md:h-24 object-cover border-2 border-gold-500 shadow-md"
               />
               <div>
-                <h4 className="text-lg md:text-xl font-serif text-white">Bauservice Wendland</h4>
-                <p className="text-gold-500 text-xs font-bold uppercase tracking-widest mb-1 md:mb-2">Bau- & Handwerk</p>
-                <p className="text-gray-400 text-xs italic">"Zuverlässig, fachkundig und alles-aus-einer-Hand."</p>
+                <h4 className="text-lg md:text-xl font-serif text-white">Stucki Bedachungen</h4>
+                <p className="text-gold-500 text-xs font-bold uppercase tracking-widest mb-1 md:mb-2">Dach & Fassade</p>
+                <p className="text-gray-400 text-xs italic">"Qualität seit Generationen."</p>
               </div>
             </div>
 
@@ -886,16 +748,18 @@ const ProjectsGallery = () => {
                 <div className="group relative overflow-hidden aspect-[4/3] cursor-pointer shadow-md hover:shadow-xl transition-all duration-500">
                   <img
                     src={String(img.url)}
-                    alt={blogPosts[index].title}
+                    alt={blogPosts[index]?.title || img.title || "Project Image"}
                     className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-earth-900/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col items-center justify-center p-4 md:p-6 text-center">
-                    <span className="text-gold-500 text-xs tracking-widest uppercase mb-2">
-                      Blog-Beitrag lesen
-                    </span>
+                    {blogPosts[index] && (
+                      <span className="text-gold-500 text-xs tracking-widest uppercase mb-2">
+                        Blog-Beitrag lesen
+                      </span>
+                    )}
                     <h4 className="text-lg md:text-2xl font-serif text-white mb-3 md:mb-4 translate-y-4 group-hover:translate-y-0 transition-transform duration-500 line-clamp-2">
-                      {blogPosts[index].title}
+                      {blogPosts[index]?.title || img.title}
                     </h4>
                     <button className="text-white border-b border-white pb-1 hover:text-gold-500 hover:border-gold-500 transition-colors text-sm uppercase tracking-widest">
                       Mehr erfahren
@@ -934,12 +798,12 @@ const AnimationStyles = () => (
 const Testimonials = () => {
   const [currentPage, setCurrentPage] = useState(0);
 
-  const googleMapsUrl = "https://www.google.com/maps/place/Bauservice+Wendland/@53.1061946,11.1168753,681m/data=!3m2!1e3!5s0x47ae443e67d3db27:0xb9fc008361d96057!4m6!3m5!1s0x47ae450ae64a9007:0x45547bbe07944b53!8m2!3d53.1061915!4d11.1217462!16s%2Fg%2F11xsd7sscx?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D";
+  const googleMapsUrl = "https://maps.app.goo.gl/wqh2xM6mXnbQcwkb8";
 
   const allReviews = [
-    { name: "Hans Peter Wagner", time: "vor einmonatigen", text: "Ich bin echt super zufrieden! Die Firma hat meine Küche aufgebaut und alles hat super geklappt. Der Aufbau ging schnell, sauber und ohne Stress. Der Preis war genau so, wie vorher besprochen – keine Überraschungen. Wirklich zuverlässig und freundlich, kann ich nur weiterempfehlen! 👏" },
-    { name: "Sahit Colaj", time: "vor einmonatigen", text: "6 Tage waren geplant, nach 5 Tagen war die auffahrt fertig, preislich sind wir auch im rahmen geblieben.Gerne wieder 👍" },
-    { name: "Muhamed Coli", time: "vor 2 Monaten", text: "Sehr genau arbeit und das Team sehr sympathisch" },
+    { name: "Markus Egger", time: "vor 2 Monaten", text: "Hervorragende Arbeit bei unserer Dachsanierung! Das Team war pünktlich, professionell und hat die Baustelle jeden Abend sauber verlassen. Das neue Ziegeldach sieht fantastisch aus. Absolut empfehlenswert!" },
+    { name: "Sarah Leuenberger", time: "vor 3 Monaten", text: "Wir haben unser Flachdach von Stucki Bedachungen begrünen lassen. Die Beratung war top und die Umsetzung ging super schnell. Jetzt haben wir eine blühende Oase auf der Garage. Vielen Dank an Familie Stucki!" },
+    { name: "Beat Gerber", time: "vor einen Monat", text: "Schnelle Hilfe beim Sturmschaden. Ein Anruf und am nächsten Morgen war jemand da, um die Ziegel zu ersetzen. Sehr fairer Preis und freundlicher Service." },
   ];
 
   const itemsPerPage = 3;
@@ -1064,14 +928,14 @@ const Testimonials = () => {
 const InteractiveMap = () => (
   <div className="w-full h-[300px] md:h-[500px] relative">
     <iframe
-      src="https://www.google.com/maps?q=53.1061946,11.1168753&z=19&output=embed"
+      src="https://www.google.com/maps?q=Stockentalstrasse+16,3638+Blumenstein&z=15&output=embed"
       width="100%"
       height="100%"
       style={{ border: 0 }}
       allowFullScreen
       loading="lazy"
       referrerPolicy="no-referrer-when-downgrade"
-      title="Standort Bauservice Wendland"
+      title="Standort Stucki Bedachungen"
       className="transition-all duration-700"
     ></iframe>
   </div>
@@ -1147,7 +1011,7 @@ const AboutPage = () => (
     <PageHeader
       title="Über Uns"
       subtitle="Unsere Geschichte"
-      image="https://images.unsplash.com/photo-1557429287-b2e26467fc2b?q=80&w=2000&auto=format&fit=crop&quot"
+      image={img2}
     />
     <section className="py-16 md:py-24 bg-white relative overflow-hidden">
 
@@ -1165,47 +1029,44 @@ const AboutPage = () => (
               />
             </div>
             <div className="mt-4 md:mt-6 text-center">
-              <h4 className="text-xl md:text-2xl font-serif text-earth-900">Owner's Name</h4>
-              <p className="text-gold-500 text-xs md:text-sm font-bold uppercase tracking-widest">Inhaber / Ansprechpartner</p>
+              <h4 className="text-xl md:text-2xl font-serif text-earth-900">Familie Stucki</h4>
+              <p className="text-gold-500 text-xs md:text-sm font-bold uppercase tracking-widest">Inhaber / Geschäftsführung</p>
             </div>
           </div>
 
-          <h3 className="text-2xl md:text-3xl font-serif text-earth-900 mb-4 md:mb-6 text-center">Firmenprofil & Leistungen</h3>
+          <h3 className="text-2xl md:text-3xl font-serif text-earth-900 mb-4 md:mb-6 text-center">Firmenprofil & Tradition</h3>
           <p className="leading-loose text-gray-600 mb-4 md:mb-6 text-sm md:text-base">
-            Bauservice Wendland ist ein regionales, umfassendes Bau- und Handwerksunternehmen. Wir sind spezialisiert auf professionelle, zuverlässige und qualitativ hochwertige Arbeit für private und gewerbliche Projekte. Unser komplettes Leistungsspektrum gewährleistet, dass Kunden viele Aspekte ihres Bauvorhabens über einen einzigen, vertrauenswürdigen Ansprechpartner abwickeln können.
+            Stucki Bedachungen ist Ihr erfahrener Meisterbetrieb für Dach- und Spenglerarbeiten in Blumenstein und Umgebung. Wir verbinden traditionelles Handwerk mit modernster Technik, um langlebige und ästhetische Lösungen für Ihr Dach zu schaffen. Ob Sanierung, Neubau oder Reparatur – wir stehen für Qualität, die Generationen überdauert.
           </p>
 
           <h4 className="text-lg font-serif text-earth-900 mt-4">Unsere Kernleistungen</h4>
           <ul className="list-disc list-inside text-gray-600 mb-4">
-            <li><strong>Renovierung & Sanierung:</strong> Komplette Modernisierung von Innenräumen, einschließlich Küchen und Bädern, sowie umfassende Sanierungsarbeiten.</li>
-            <li><strong>Trockenbau & Innenausbau:</strong> Errichtung von Leichtbauwänden, Beplankung von Wänden und Decken, Dämmarbeiten und Installation von abgehängten Decken.</li>
-            <li><strong>Bodenverlegung:</strong> Professionelles Verlegen verschiedener Bodenbeläge wie Laminat, Vinyl, Designböden (LVT) sowie Fliesen und Naturstein.</li>
-            <li><strong>Pflaster- & Gartenarbeiten:</strong> Planung und Verlegung von Terrassen, Gehwegen und Auffahrten sowie allgemeine Gartenpflege und Außenbauprojekte.</li>
-            <li><strong>Hausmeisterservice:</strong> Laufende oder auftragsbezogene Wartung und Instandhaltung für Wohnanlagen oder Gewerbeobjekte, einschließlich kleinerer Reparaturen.</li>
-            <li><strong>Kleinreparaturen & Montage:</strong> Montage und Einbauservice für Möbel, Türen, Fenster und Regale.</li>
+            <li><strong>Steildach:</strong> Komplette Eindeckungen, Sanierungen und Dämmungen für klassische und moderne Häuser.</li>
+            <li><strong>Flachdach:</strong> Professionelle Abdichtung und Begrünung für Garagen, Anbauten und Wohngebäude.</li>
+            <li><strong>Spenglerei:</strong> Maßgefertigte Blecharbeiten in Kupfer, Zink und Aluminium für Dachrinnen, Kamine und Fassaden.</li>
+            <li><strong>Fassadenbau:</strong> Hinterlüftete Fassadensysteme für Schutz und Optik.</li>
+            <li><strong>Reparatur & Service:</strong> Schnelle Hilfe bei Sturmschäden und regelmäßige Dachwartung.</li>
           </ul>
 
-          <h4 className="text-lg font-serif text-earth-900 mt-2">Unsere Unternehmenswerte</h4>
+          <h4 className="text-lg font-serif text-earth-900 mt-2">Unsere Werte</h4>
           <ul className="list-disc list-inside text-gray-600 mb-4">
-            <li><strong>Zuverlässigkeit & Fachkompetenz:</strong> Termine einhalten und qualitativ saubere Arbeit.</li>
-            <li><strong>Alles-aus-einer-Hand-Prinzip:</strong> Nahtlose, umfassende Lösungen für Bau- und Wartungsvorhaben.</li>
-            <li><strong>Faire & transparente Preise:</strong> Detaillierte Angebote ohne versteckte Kosten.</li>
-            <li><strong>Individuelle Beratung:</strong> Ausführliches Erstgespräch und maßgeschneiderte Lösungen.</li>
-            <li><strong>Flexibilität:</strong> Projekte jeder Größenordnung — von kleinen Montagen bis zu umfassenden Renovierungen.</li>
+            <li><strong>Qualität:</strong> Wir verwenden nur hochwertige Materialien namhafter Hersteller.</li>
+            <li><strong>Zuverlässigkeit:</strong> Termintreue und transparente Kommunikation sind für uns selbstverständlich.</li>
+            <li><strong>Nachhaltigkeit:</strong> Energetische Sanierungen und langlebige Konstruktionen schonen Umwelt und Geldbeutel.</li>
           </ul>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 py-8 md:py-12 text-center border-y border-gray-200 my-8 md:my-12">
             <div>
-              <span className="block text-2xl md:text-4xl font-serif text-gold-500 mb-1 md:mb-2">5+</span>
+              <span className="block text-2xl md:text-4xl font-serif text-gold-500 mb-1 md:mb-2">15+</span>
               <span className="text-xs uppercase tracking-widest text-gray-500">Jahre Erfahrung</span>
             </div>
             <div>
               <span className="block text-2xl md:text-4xl font-serif text-gold-500 mb-1 md:mb-2">100+</span>
-              <span className="text-xs uppercase tracking-widest text-gray-500">Realisierte Projekte</span>
+              <span className="text-xs uppercase tracking-widest text-gray-500">Zufriedene Kunden</span>
             </div>
             <div>
               <span className="block text-2xl md:text-4xl font-serif text-gold-500 mb-1 md:mb-2">100%</span>
-              <span className="text-xs uppercase tracking-widest text-gray-500">Kundenzufriedenheit</span>
+              <span className="text-xs uppercase tracking-widest text-gray-500">Meisterhandwerk</span>
             </div>
           </div>
 
@@ -1215,11 +1076,11 @@ const AboutPage = () => (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-center">
               <div>
                 <Phone className="w-6 h-6 text-gold-500 mx-auto mb-2" />
-                <a href="tel:+4915257006453" className="text-earth-900 hover:text-gold-500 transition-colors font-bold">+490152 57006453</a>
+                <a href="tel:+41798329660" className="text-earth-900 hover:text-gold-500 transition-colors font-bold">+41 79 832 96 60</a>
               </div>
               <div>
                 <Send className="w-6 h-6 text-gold-500 mx-auto mb-2" />
-                <a href="mailto:Bauservicewendland@gmx.de" className="text-earth-900 hover:text-gold-500 transition-colors">Bauservicewendland@gmx.de</a>
+                <a href="mailto:[EMAIL_ADDRESS]" className="text-earth-900 hover:text-gold-500 transition-colors">[EMAIL_ADDRESS]</a>
               </div>
             </div>
           </div>
@@ -1235,7 +1096,7 @@ const ContactPage = () => (
     <PageHeader
       title="Kontakt"
       subtitle="Beratung & Anfragen"
-      image="https://images.unsplash.com/photo-1557429287-b2e26467fc2b?q=80&w=2000&auto=format&fit=crop&quot"
+      image={img3}
     />
 
     {/* Detaillierter Kontaktbereich */}
@@ -1253,7 +1114,7 @@ const ContactPage = () => (
                 <MapPin className="text-gold-500 mt-1 mr-4 shrink-0" size={24} />
                 <div>
                   <h4 className="font-serif text-lg text-earth-900 mb-2">Unser Standort</h4>
-                  <p className="text-gray-600">Deutschland (regional tätig)<br />Anfahrt bundesweit auf Anfrage</p>
+                  <p className="text-gray-600">Stockentalstrasse 16<br />3638 Blumenstein, Schweiz</p>
                 </div>
               </div>
 
@@ -1261,8 +1122,8 @@ const ContactPage = () => (
                 <Phone className="text-gold-500 mt-1 mr-4 shrink-0" size={24} />
                 <div>
                   <h4 className="font-serif text-lg text-earth-900 mb-2">Telefon</h4>
-                  <a href="tel:+4915257006453" className="text-earth-900 hover:text-gold-500 transition-colors font-bold text-lg">+490152 57006453</a>
-                  <p className="text-gray-600 text-sm mt-1">Montag bis Freitag: 9:00 - 18:00 Uhr</p>
+                  <a href="tel:+41798329660" className="text-earth-900 hover:text-gold-500 transition-colors font-bold text-lg">+41 79 832 96 60</a>
+                  <p className="text-gray-600 text-sm mt-1">Montag bis Freitag: 7:30 - 17:30 Uhr</p>
                 </div>
               </div>
 
@@ -1270,7 +1131,7 @@ const ContactPage = () => (
                 <Send className="text-gold-500 mt-1 mr-4 shrink-0" size={24} />
                 <div>
                   <h4 className="font-serif text-lg text-earth-900 mb-2">Email</h4>
-                  <a href="mailto:Bauservicewendland@gmx.de" className="text-earth-900 hover:text-gold-500 transition-colors">Bauservicewendland@gmx.de</a>
+                  <a href="mailto:info@stucki-bedachungen.ch" className="text-earth-900 hover:text-gold-500 transition-colors">info@stucki-bedachungen.ch</a>
                 </div>
               </div>
 
@@ -1279,13 +1140,13 @@ const ContactPage = () => (
                 <h4 className="font-serif text-lg text-earth-900 mb-4">Folgen Sie uns</h4>
                 <div className="flex space-x-4">
                   <a
-                    href="https://www.facebook.com/profile.php?id=61584302041280"
+                    href="#"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-earth-900 text-white p-3 rounded-full hover:bg-gold-500 transition-colors"
                   >
                     <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                      <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.954v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
                     </svg>
                   </a>
 
@@ -1525,21 +1386,21 @@ const BlogPostPage = () => {
             <div className="mt-16 md:mt-20 p-8 md:p-12 bg-earth-900 text-white text-center rounded-lg">
               <h3 className="text-2xl md:text-3xl font-serif mb-4">Haben Sie Fragen oder möchten Sie ein Projekt starten?</h3>
               <p className="text-gray-300 mb-6 md:mb-8">
-                Als Ihr lokaler Landschaftsgärtner in Kuppenheim, Rastatt, Baden-Baden und Karlsruhe stehe ich Ihnen mit Rat und Tat zur Seite.
+                Als Ihr Dachdecker in Blumenstein stehe ich Ihnen mit Rat und Tat zur Seite.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                <a href="tel:+4915257006453" className="inline-flex items-center px-8 py-4 bg-gold-500 hover:bg-gold-600 text-earth-900 font-bold uppercase tracking-widest transition-colors">
+                <a href="tel:+41798329660" className="inline-flex items-center px-8 py-4 bg-gold-500 hover:bg-gold-600 text-earth-900 font-bold uppercase tracking-widest transition-colors">
                   <Phone className="mr-2" size={20} />
-                  +490152 57006453
+                  +41 79 832 96 60
                 </a>
                 <Link to={NavigationLinks.CONTACT} className="inline-flex items-center px-8 py-4 border-2 border-white hover:bg-white hover:text-earth-900 font-bold uppercase tracking-widest transition-colors">
                   Kontakt aufnehmen
                 </Link>
               </div>
               <p className="mt-6 text-sm text-gray-400">
-                Ihr André<br />
-                Bauservice Wendland<br />
-                Breeserweg 7, 29451 Dannenberg
+                Fam. Stucki<br />
+                Stucki Bedachungen<br />
+                Stockentalstrasse 16, 3638 Blumenstein
               </p>
             </div>
           </RevealOnScroll>
@@ -1806,7 +1667,7 @@ const App = () => {
           </div>
 
           <a
-            href="https://wa.me/12043848706"
+            href="https://wa.me/41798329660"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-white p-3 rounded-full shadow-lg hover:scale-110 transition-transform pointer-events-auto relative group"

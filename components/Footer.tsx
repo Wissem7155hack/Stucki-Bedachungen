@@ -12,13 +12,13 @@ const Footer: React.FC = () => {
             <div className="flex items-center space-x-2">
               <Leaf className="text-gold-500 h-8 w-8" />
               <div>
-                <span className="block text-xl font-bold text-white font-serif">Bauservice Wendland</span>
-                <span className="block text-xs text-gray-400">Inhaber / Ansprechpartner: André</span>
-                <span className="block text-[0.6rem] tracking-[0.4em] text-gold-500 uppercase">Breeserweg 7, 29451 Dannenberg</span>
+                <span className="block text-xl font-bold text-white font-serif">Stucki Bedachungen</span>
+                <span className="block text-xs text-gray-400">Inhaber: Familie Stucki</span>
+                <span className="block text-[0.6rem] tracking-[0.4em] text-gold-500 uppercase">Stockentalstrasse 16, 3638 Blumenstein</span>
               </div>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed font-light">
-              Gestaltung und Realisierung stilvoller und nachhaltiger Außenräume, die für Kuppenheim und seine Jahreszeiten geeignet sind.
+              Ihr Experte für Steildach, Flachdach und Fassadenbau im Berner Oberland. Qualität, die überzeugt.
             </p>
           </div>
 
@@ -40,15 +40,15 @@ const Footer: React.FC = () => {
             <ul className="space-y-4 text-gray-300 text-sm">
               <li className="flex items-start group">
                 <MapPin size={18} className="mr-3 mt-0.5 shrink-0 text-gray-500 group-hover:text-gold-500 transition-colors" />
-                <span>Breeserweg 7, 29451 Dannenberg</span>
+                <span>Stockentalstrasse 16, 3638 Blumenstein</span>
               </li>
               <li className="flex items-center group">
                 <Phone size={18} className="mr-3 shrink-0 text-gray-500 group-hover:text-gold-500 transition-colors" />
-                <span>0152 57006453</span>
+                <span>+41 79 832 96 60</span>
               </li>
               <li className="flex items-center group">
                 <Mail size={18} className="mr-3 shrink-0 text-gray-500 group-hover:text-gold-500 transition-colors" />
-                <span>Bauservicewendland@gmx.de</span>
+                <span>info@stucki-bedachungen.ch</span>
               </li>
             </ul>
           </div>
@@ -83,7 +83,7 @@ const Footer: React.FC = () => {
         </div>
 
         <div className="border-t border-white/5 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-500 text-xs">
-          <p>&copy; {new Date().getFullYear()} Bauservice Wendland. Alle Rechte vorbehalten.</p>
+          <p>&copy; {new Date().getFullYear()} Stucki Bedachungen. Alle Rechte vorbehalten.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-white transition-colors">Datenschutzrichtlinie</a>
             <a href="#" className="hover:text-white transition-colors">Nutzungsbedingungen</a>
